@@ -1,65 +1,137 @@
-<<<<<<< HEAD
+
+// ============================
+// 1. MOBILE MENU
+// ============================
 
 let menuToggle = document.getElementById("menuToggle");
 let navLinks = document.getElementById("navLinks");
 
-// Mobile menu open and close
-menuToggle.addEventListener("click", function () {
-    navLinks.classList.toggle("active");
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", function () {
+        navLinks.classList.toggle("active");
 
-    if (navLinks.classList.contains("active")) {
-        menuToggle.innerHTML = "✕";
-        menuToggle.setAttribute("aria-label", "Close menu");
-    } else {
-        menuToggle.innerHTML = "☰";
-        menuToggle.setAttribute("aria-label", "Open menu");
-    }
-});
-
-// Close menu after clicking a navigation link
-let navItems = document.querySelectorAll(".nav-links a");
-
-navItems.forEach(function (item) {
-    item.addEventListener("click", function () {
-        navLinks.classList.remove("active");
-        menuToggle.innerHTML = "☰";
-        menuToggle.setAttribute("aria-label", "Open menu");
+        if (navLinks.classList.contains("active")) {
+            menuToggle.innerHTML = "✕";
+        } else {
+            menuToggle.innerHTML = "☰";
+        }
     });
-});
 
-// Automatically show current year
-let year = document.getElementById("year");
-year.textContent = new Date().getFullYear();
-=======
+    let navItems = navLinks.querySelectorAll("a");
 
-let menuToggle = document.getElementById("menuToggle");
-let navLinks = document.getElementById("navLinks");
-
-// Mobile menu open and close
-menuToggle.addEventListener("click", function () {
-    navLinks.classList.toggle("active");
-
-    if (navLinks.classList.contains("active")) {
-        menuToggle.innerHTML = "✕";
-        menuToggle.setAttribute("aria-label", "Close menu");
-    } else {
-        menuToggle.innerHTML = "☰";
-        menuToggle.setAttribute("aria-label", "Open menu");
-    }
-});
-
-// Close menu after clicking a navigation link
-let navItems = document.querySelectorAll(".nav-links a");
-
-navItems.forEach(function (item) {
-    item.addEventListener("click", function () {
-        navLinks.classList.remove("active");
-        menuToggle.innerHTML = "☰";
-        menuToggle.setAttribute("aria-label", "Open menu");
+    navItems.forEach(function (item) {
+        item.addEventListener("click", function () {
+            navLinks.classList.remove("active");
+            menuToggle.innerHTML = "☰";
+        });
     });
+}
+
+
+// ============================
+// 2. AUTOMATIC FOOTER YEAR
+// ============================
+
+let year = document.getElementById("year");
+
+if (year) {
+    year.textContent = new Date().getFullYear();
+}
+
+
+// ============================
+// 3. TYPING EFFECT
+// ============================
+
+let typingText = document.getElementById("typingText");
+
+if (typingText) {
+    let words = [
+        "Software Engineering Student",
+        "Aspiring Web Developer",
+        "Problem Solver"
+    ];
+
+    let wordIndex = 0;
+    let charIndex = 0;
+    let deleting = false;
+
+    function typeEffect() {
+        let currentWord = words[wordIndex];
+
+        if (deleting) {
+            charIndex--;
+        } else {
+            charIndex++;
+        }
+
+        typingText.textContent = currentWord.substring(0, charIndex);
+
+        let speed = deleting ? 45 : 90;
+
+        if (!deleting && charIndex === currentWord.length) {
+            deleting = true;
+            speed = 1400;
+        } else if (deleting && charIndex === 0) {
+            deleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            speed = 400;
+        }
+
+        setTimeout(typeEffect, speed);
+    }
+
+    typeEffect();
+}
+
+
+// ============================
+// 4. SCROLL REVEAL ANIMATION
+// ============================
+
+let revealElements = document.querySelectorAll(
+    ".section-heading, .about-card, .skill-item, .project-card, .contact-box"
+);
+
+revealElements.forEach(function (element) {
+    element.classList.add("reveal");
 });
 
-// Automatically show current year in footer
-let year = document.getElementById("year");
-year.textContent = new Date().getFullYear();
->>>>>>> 4f08cee0de9da863292ad5858e253006894cf776
+let observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(function (element) {
+    observer.observe(element);
+});
+
+
+// ============================
+// 5. BACK TO TOP BUTTON
+// ============================
+
+let backToTop = document.getElementById("backToTop");
+
+if (backToTop) {
+    window.addEventListener("scroll", function () {
+        if (window.scrollY > 350) {
+            backToTop.classList.add("show");
+        } else {
+            backToTop.classList.remove("show");
+        }
+    });
+
+    backToTop.addEventListener("click", function () {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+}

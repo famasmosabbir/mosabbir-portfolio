@@ -4,19 +4,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mosabbir | Portfolio</title>
-    <meta name="description" content="Mosabbir's personal portfolio website. Software Engineering student and aspiring developer.">
+
+    <title>Mosabbir | Software Engineering Student</title>
+
+    <meta name="description" content="Mosabbir Hosain Famas - Software Engineering student, aspiring web developer and programmer. Explore my skills and projects.">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- Navigation -->
+    <!-- ================= NAVBAR ================= -->
+
     <header class="header">
         <nav class="navbar container">
-            <a href="#home" class="logo">Mosabbir<span>.</span></a>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            <a href="#home" class="logo">
+                Mosabbir<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open menu">
                 ☰
             </button>
 
@@ -25,109 +38,193 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="nav-contact">Contact Me</a></li>
+                <li>
+                    <a href="#contact" class="nav-contact">
+                        Contact Me
+                    </a>
+                </li>
             </ul>
+
         </nav>
     </header>
 
-    <!-- Hero Section -->
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <main>
+
     <section class="hero container" id="home">
+
         <div class="hero-content">
+
             <p class="eyebrow">HELLO, I'M</p>
 
-            <h1>Mosabbir Hosain <span>Famas</span></h1>
+            <h1>
+                Mosabbir Hosain
+                <span>Famas</span>
+            </h1>
 
-            <h2>Software Engineering Student</h2>
+            <h2>
+                <span class="typing-text" id="typingText"></span>
+            </h2>
 
             <p class="hero-description">
                 I am a passionate Software Engineering student who enjoys
                 learning programming, building websites, and solving problems
-                through technology.
+                through technology. I love exploring new ideas and creating
+                useful digital experiences.
             </p>
 
             <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary">View My Projects</a>
-                <a href="#contact" class="btn btn-outline">Contact Me</a>
+
+                <a href="#projects" class="btn btn-primary">
+                    View My Projects
+                </a>
+
+                <a href="#contact" class="btn btn-outline">
+                    Contact Me
+                </a>
+
             </div>
 
             <div class="hero-socials">
-                <a href="https://github.com/famasmosabbir" target="_blank" rel="noopener noreferrer">
+
+                <a href="https://github.com/famasmosabbir"
+                   target="_blank"
+                   rel="noopener noreferrer">
                     GitHub ↗
                 </a>
+
                 <span>•</span>
-                <a href="#contact">Let's connect</a>
+
+                <a href="#contact">
+                    Let's Connect
+                </a>
+
             </div>
+
         </div>
 
-        <!-- Hero Image -->
+
+        <!-- Profile Image -->
+
         <div class="hero-image">
+
             <div class="image-shape"></div>
 
-            <img src="profile.jpeg"
-                 alt="Mosabbir's profile photo"
-                 class="profile-img">
+            <img
+                src="profile.jpeg"
+                alt="Mosabbir Hosain Famas profile photo"
+                class="profile-img"
+            >
 
             <div class="image-tag">
                 <span class="tag-dot"></span>
                 Software Engineering
             </div>
+
         </div>
+
     </section>
 
-    <!-- About Section -->
+
+    <!-- ================= ABOUT SECTION ================= -->
+
     <section class="section about-section" id="about">
+
         <div class="container">
+
             <div class="section-heading">
+
                 <p class="eyebrow">GET TO KNOW ME</p>
-                <h2>About <span>Me</span></h2>
+
+                <h2>
+                    About <span>Me</span>
+                </h2>
+
+                <p class="section-subtitle">
+                    A little introduction about myself and my journey.
+                </p>
+
             </div>
 
+
             <div class="about-content">
+
                 <div class="about-card">
+
                     <div class="about-icon">👨‍💻</div>
+
                     <h3>Who I Am</h3>
+
                     <p>
                         I am studying Software Engineering at Daffodil
                         International University. I enjoy exploring new
                         technologies and improving my coding skills.
                     </p>
+
                 </div>
 
+
                 <div class="about-card">
+
                     <div class="about-icon">🎯</div>
+
                     <h3>My Goal</h3>
+
                     <p>
                         My goal is to become a skilled software developer
                         and create useful, user-friendly applications
                         that solve real-world problems.
                     </p>
+
                 </div>
 
+
                 <div class="about-card">
+
                     <div class="about-icon">🌱</div>
+
                     <h3>Currently Learning</h3>
+
                     <p>
                         I am improving my knowledge of web development,
                         programming fundamentals, data structures,
                         and software development.
                     </p>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- Skills Section -->
+
+    <!-- ================= SKILLS SECTION ================= -->
+
     <section class="section" id="skills">
+
         <div class="container">
+
             <div class="section-heading">
+
                 <p class="eyebrow">WHAT I KNOW</p>
-                <h2>My <span>Skills</span></h2>
+
+                <h2>
+                    My <span>Skills</span>
+                </h2>
+
                 <p class="section-subtitle">
                     Technologies and tools I am learning and working with.
                 </p>
+
             </div>
 
+
             <div class="skills-grid">
+
                 <div class="skill-item">
                     <div class="skill-top">
                         <span>HTML</span>
@@ -135,6 +232,7 @@
                     </div>
                     <p>Web page structure</p>
                 </div>
+
 
                 <div class="skill-item">
                     <div class="skill-top">
@@ -144,6 +242,7 @@
                     <p>Web design and styling</p>
                 </div>
 
+
                 <div class="skill-item">
                     <div class="skill-top">
                         <span>JavaScript</span>
@@ -151,6 +250,7 @@
                     </div>
                     <p>Interactive web pages</p>
                 </div>
+
 
                 <div class="skill-item">
                     <div class="skill-top">
@@ -160,6 +260,7 @@
                     <p>Programming fundamentals</p>
                 </div>
 
+
                 <div class="skill-item">
                     <div class="skill-top">
                         <span>Java</span>
@@ -168,6 +269,7 @@
                     <p>Object-oriented programming</p>
                 </div>
 
+
                 <div class="skill-item">
                     <div class="skill-top">
                         <span>Git & GitHub</span>
@@ -175,111 +277,217 @@
                     </div>
                     <p>Version control basics</p>
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- Projects Section -->
+
+    <!-- ================= PROJECTS SECTION ================= -->
+
     <section class="section projects-section" id="projects">
+
         <div class="container">
+
             <div class="section-heading">
+
                 <p class="eyebrow">MY WORK</p>
-                <h2>Featured <span>Projects</span></h2>
+
+                <h2>
+                    Featured <span>Projects</span>
+                </h2>
+
                 <p class="section-subtitle">
                     Some projects from my learning and development journey.
                 </p>
+
             </div>
 
+
             <div class="projects-grid">
+
+                <!-- Project 1 -->
+
                 <article class="project-card">
+
                     <div class="project-number">PROJECT 01</div>
+
                     <div class="project-icon">🚗</div>
+
                     <h3>Vehicle Service Management</h3>
+
                     <p>
                         A C programming project to manage vehicle service
                         records, customer information, and service status.
                     </p>
+
                     <div class="project-tags">
                         <span>C</span>
                         <span>Structures</span>
                         <span>Programming</span>
                     </div>
-                    <a href="https://github.com/famasmosabbir" target="_blank" rel="noopener noreferrer" class="project-link">
+
+                    <a href="https://github.com/famasmosabbir"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         View on GitHub ↗
                     </a>
+
                 </article>
 
+
+                <!-- Project 2 -->
+
                 <article class="project-card">
+
                     <div class="project-number">PROJECT 02</div>
+
                     <div class="project-icon">🤖</div>
+
                     <h3>AstroBot Mission System</h3>
+
                     <p>
                         A Java OOP project using classes, abstract classes,
                         interfaces, and inheritance to model a space robot.
                     </p>
+
                     <div class="project-tags">
                         <span>Java</span>
                         <span>OOP</span>
                         <span>Interfaces</span>
                     </div>
-                    <a href="https://github.com/famasmosabbir" target="_blank" rel="noopener noreferrer" class="project-link">
+
+                    <a href="https://github.com/famasmosabbir"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
                         View on GitHub ↗
                     </a>
+
                 </article>
 
+
+                <!-- Project 3 -->
+
                 <article class="project-card">
+
                     <div class="project-number">PROJECT 03</div>
+
                     <div class="project-icon">🌐</div>
+
                     <h3>Personal Portfolio</h3>
+
                     <p>
                         A responsive personal portfolio website to showcase
                         my profile, skills, projects, and contact information.
                     </p>
+
                     <div class="project-tags">
                         <span>HTML</span>
                         <span>CSS</span>
                         <span>JavaScript</span>
                     </div>
-                    <a href="https://github.com/famasmosabbir/mosabbir-portfolio" target="_blank" rel="noopener noreferrer" class="project-link">
-                        View on GitHub
+
+                    <a href="https://github.com/famasmosabbir/mosabbir-portfolio"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View on GitHub ↗
                     </a>
+
                 </article>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- Contact Section -->
+
+    <!-- ================= CONTACT SECTION ================= -->
+
     <section class="section contact-section" id="contact">
+
         <div class="container">
+
             <div class="contact-box">
+
                 <p class="eyebrow">LET'S CONNECT</p>
-                <h2>Have a project in <span>mind?</span></h2>
+
+                <h2>
+                    Have a project in <span>mind?</span>
+                </h2>
+
                 <p>
                     I am always interested in learning, collaborating,
                     and connecting with people in technology.
+                    Feel free to contact me.
                 </p>
 
                 <div class="contact-buttons">
-                    <a href="https://github.com/famasmosabbir" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+
+                    <a href="https://github.com/famasmosabbir"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-primary">
                         Visit My GitHub ↗
                     </a>
-                    <a href="mailto:your-email@example.com" class="btn btn-outline">
+
+                    <a href="mailto:your-email@example.com"
+                       class="btn btn-outline">
                         Send Me an Email
                     </a>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
 
-    <!-- Footer -->
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
     <footer class="footer">
+
         <div class="container footer-content">
-            <a href="#home" class="logo">Mosabbir<span>.</span></a>
-            <p>Designed & built by Mosabbir Hosain Famas</p>
-            <p>© <span id="year"></span> All rights reserved.</p>
+
+            <a href="#home" class="logo">
+                Mosabbir<span>.</span>
+            </a>
+
+            <p>
+                Designed & built by Mosabbir Hosain Famas
+            </p>
+
+            <p>
+                © <span id="year"></span> All rights reserved.
+            </p>
+
         </div>
+
     </footer>
 
+
+    <!-- BACK TO TOP BUTTON -->
+
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
     <script src="script.js"></script>
+
 </body>
 </html>
