@@ -1,7 +1,5 @@
 
-// ============================
-// 1. MOBILE MENU
-// ============================
+
 
 let menuToggle = document.getElementById("menuToggle");
 let navLinks = document.getElementById("navLinks");
@@ -28,9 +26,7 @@ if (menuToggle && navLinks) {
 }
 
 
-// ============================
-// 2. AUTOMATIC FOOTER YEAR
-// ============================
+
 
 let year = document.getElementById("year");
 
@@ -39,9 +35,7 @@ if (year) {
 }
 
 
-// ============================
-// 3. TYPING EFFECT
-// ============================
+
 
 let typingText = document.getElementById("typingText");
 
@@ -85,9 +79,7 @@ if (typingText) {
 }
 
 
-// ============================
-// 4. SCROLL REVEAL ANIMATION
-// ============================
+
 
 let revealElements = document.querySelectorAll(
     ".section-heading, .about-card, .skill-item, .project-card, .contact-box"
@@ -113,9 +105,7 @@ revealElements.forEach(function (element) {
 });
 
 
-// ============================
-// 5. BACK TO TOP BUTTON
-// ============================
+
 
 let backToTop = document.getElementById("backToTop");
 

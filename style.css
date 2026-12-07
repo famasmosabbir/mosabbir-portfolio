@@ -1,9 +1,6 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
-/* =========================
-   1. GLOBAL SETTINGS
-========================= */
 
 * {
     margin: 0;
@@ -60,9 +57,7 @@ button {
     }
 }
 
-/* =========================
-   2. NAVIGATION
-========================= */
+
 
 .header {
     position: sticky;
@@ -131,9 +126,7 @@ button {
     color: var(--text);
 }
 
-/* =========================
-   3. HERO SECTION
-========================= */
+
 
 .hero {
     min-height: 680px;
@@ -272,9 +265,7 @@ button {
     color: var(--primary);
 }
 
-/* =========================
-   4. PROFILE PHOTO
-========================= */
+
 
 .hero-image {
     position: relative;
@@ -344,9 +335,7 @@ button {
     margin-right: 8px;
 }
 
-/* =========================
-   5. COMMON SECTIONS
-========================= */
+
 
 .section {
     padding: 100px 0;
@@ -373,9 +362,7 @@ button {
     font-size: 15px;
 }
 
-/* =========================
-   6. ABOUT SECTION
-========================= */
+
 
 .about-content {
     display: grid;
@@ -418,9 +405,7 @@ button {
     font-size: 14px;
 }
 
-/* =========================
-   7. SKILLS SECTION
-========================= */
+
 
 .skills-grid {
     display: grid;
@@ -465,9 +450,7 @@ button {
     font-size: 13px;
 }
 
-/* =========================
-   8. PROJECTS SECTION
-========================= */
+
 
 .projects-grid {
     display: grid;
@@ -540,9 +523,7 @@ button {
     text-decoration: underline;
 }
 
-/* =========================
-   9. CONTACT SECTION
-========================= */
+
 
 .contact-section {
     padding: 95px 0;
@@ -572,9 +553,7 @@ button {
     justify-content: center;
 }
 
-/* =========================
-   10. FOOTER
-========================= */
+
 
 .footer {
     border-top: 1px solid var(--border);
@@ -594,9 +573,7 @@ button {
     font-size: 12px;
 }
 
-/* =========================
-   11. BACK TO TOP BUTTON
-========================= */
+
 
 .back-to-top {
     position: fixed;
@@ -627,9 +604,7 @@ button {
     transform: translateY(-5px);
 }
 
-/* =========================
-   12. SCROLL REVEAL
-========================= */
+
 
 .reveal {
     opacity: 0;
@@ -642,9 +617,7 @@ button {
     transform: translateY(0);
 }
 
-/* =========================
-   13. RESPONSIVE DESIGN
-========================= */
+
 
 @media (max-width: 900px) {
     .hero {
@@ -779,7 +752,7 @@ button {
     }
 }
 
-/* Accessibility */
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,

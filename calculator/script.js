@@ -11,7 +11,6 @@ buttons.forEach(function(button) {
         let value = button.dataset.value;
         let action = button.dataset.action;
 
-        // Clear calculator
         if (action === "clear") {
             display.textContent = "0";
             firstNumber = "";
@@ -20,7 +19,7 @@ buttons.forEach(function(button) {
             return;
         }
 
-        // Delete last digit
+        
         if (action === "delete") {
             if (display.textContent.length > 1) {
                 display.textContent =
@@ -31,7 +30,7 @@ buttons.forEach(function(button) {
             return;
         }
 
-        // Select operator
+        
         if (value === "+" || value === "-" ||
             value === "*" || value === "/") {
 
@@ -41,7 +40,7 @@ buttons.forEach(function(button) {
             return;
         }
 
-        // Calculate result
+       
         if (action === "equal") {
             if (operator === "") {
                 return;
@@ -72,7 +71,6 @@ buttons.forEach(function(button) {
             return;
         }
 
-        // Enter number
         if (value !== undefined) {
             if (waitingForSecond) {
                 display.textContent = value === "." ? "0." : value;
